@@ -1,6 +1,4 @@
-# Roadmap 🎯
-
-## v0.2.1 -> v0.3.0 
+# v0.2.1 -> v0.3.0 🎯
 
 + Access Layer
     - [ ] Encapsulate a `.exe` software version
@@ -14,10 +12,13 @@
 + Documentation
     - [ ] Optimize and integrate online documents
     - [ ] Optimize and resolve sphinx related problem
+    - [ ] Make developer-related documents
+        - ~~Git Operation~~
+        - ~~Local deployment~~
+        - Algorithm append procedure 
 
 + Optimization
     - [ ] Abstract core functionalities to simplify the pipeline
-
 
 
     
