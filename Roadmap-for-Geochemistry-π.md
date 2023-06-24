@@ -33,6 +33,7 @@
 + Optimization
     - [ ] Abstract core functionalities to simplify the pipeline
     - [x] ~~Regulate CI for Python and Typescript~~
+    - [x] ~~Regulate environment variable management~~
 
 
     
