@@ -18,6 +18,7 @@
     - [ ] Define and implement the schema to store artifact 
 
 + Documentation
+    - [x] ~~Migrate online document into organization repository~~
     - [ ] Optimize and integrate online documents
     - [ ] Optimize and resolve sphinx related problem
     - [ ] Make developer-related documents
@@ -31,6 +32,7 @@
 
 + Optimization
     - [ ] Abstract core functionalities to simplify the pipeline
+    - [x] ~~Regulate CI for Python and Typescript~~
 
 
     
