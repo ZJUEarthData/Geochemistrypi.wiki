@@ -28,7 +28,7 @@
     - [ ] Make developer-related documents
         - ~~Git operation~~
         - ~~Local deployment~~
-        - Algorithm append procedure 
+        - Algorithm Functionality Addition
     - [ ] Make framework-related design drawing
         - ~~System architecture diagram~~
         - User activity diagram
