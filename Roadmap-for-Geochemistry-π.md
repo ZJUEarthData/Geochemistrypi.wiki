@@ -15,7 +15,11 @@
 
 + ML Task Storage
     - [ ] Define and implement the schema to store metadata
+        - ~~Schema specification - MLflow~~
+        - Implementation
     - [ ] Define and implement the schema to store artifact 
+        - ~~Schema specification - MLflow~~
+        - Implementation
 
 + Documentation
     - [x] ~~Migrate online document into organization repository~~
