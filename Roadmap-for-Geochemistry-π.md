@@ -14,12 +14,12 @@
         - ~~SQLite database~~
 
 + ML Task Storage
-    - [ ] Define and implement the schema to store metadata
+    - [ ] Define and implement the schema to store metadata and artifact
         - ~~Schema specification - MLflow~~
         - Implementation
-    - [ ] Define and implement the schema to store artifact 
-        - ~~Schema specification - MLflow~~
-        - Implementation
+            - Scikit-learn & MLflow 
+            - FLAML & MLflow
+            - Ray & MLflow
 
 + Documentation
     - [x] ~~Migrate online document into organization repository~~
@@ -28,7 +28,7 @@
     - [ ] Make developer-related documents
         - ~~Git operation~~
         - ~~Local deployment~~
-        - Algorithm Functionality Addition
+        - Algorithm functionality addition procedure
     - [ ] Make framework-related design drawing
         - ~~System architecture diagram~~
         - User activity diagram
@@ -39,6 +39,9 @@
     - [x] ~~Regulate CI for Python and Typescript~~
     - [x] ~~Regulate environment variable management~~
 
++ Refactoring
+    - [ ] Business logic should match to API
+    - [ ] Storage should be divided as SQLAlchemyStore and FilesystemStore
 
     
  
