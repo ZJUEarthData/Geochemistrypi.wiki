@@ -1,0 +1,28 @@
+# 1. Repression
+## 1.1 Linear Regression  
+## 1.2 Polynomial Regression
+## 1.3 Support Vector Machine
+## 1.4 Decision Tree
+## 1.5 Extra-Trees
+## 1.6 Random Forest
+## 1.7 Xgboost
+## 1.8 Deep Neural Network
+
+
+# 2.Classification
+## 2.1 Logistic Regression
+## 2.2 Support Vector Machine  
+## 2.3 Random Forest
+## 2.4 Decision Tree
+## 2.5 Extra-Trees
+## 2.6 Xgboost
+## 2.7 Deep Neural Network
+
+
+# 3.Clustering
+## 3.1 KMeans
+## 3.2 DBSCAN
+
+
+# 4.Dimensionality reduction
+## 4.1 PCA
