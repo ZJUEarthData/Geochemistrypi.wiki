@@ -17,7 +17,7 @@
     - [ ] Define and implement the schema to store metadata and artifact
         - ~~Schema specification - MLflow~~
         - Implementation
-            - Scikit-learn & MLflow 
+            - ~~Scikit-learn & MLflow~~
             - FLAML & MLflow
             - Ray & MLflow
 
@@ -28,11 +28,12 @@
     - [ ] Make developer-related documents
         - ~~Git operation~~
         - ~~Local deployment~~
+        - ~~Docker deployment~~
         - Algorithm functionality addition procedure
     - [ ] Make framework-related design drawing
         - ~~System architecture diagram~~
-        - User activity diagram
-        - MLOps pipeline diagram
+        - ~~User activity diagram~~
+        - ~~MLOps pipeline diagram~~
 
 + Optimization
     - [ ] Abstract core functionalities to simplify the pipeline
