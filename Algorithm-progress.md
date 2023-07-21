@@ -30,7 +30,8 @@
 ### 2.8 PLS
 ### 2.9 Bayesian
 ### 2.10 Gaussian Process Classification (GPC)
-### 2.11 Voting Classifie
+### 2.11 Voting Classifier
+### 2.12 RidgeClassifier
 
 # 3.Clustering
 ### 3.1 KMeans
