@@ -16,10 +16,11 @@
 + ML Task Storage
     - [ ] Define and implement the schema to store metadata and artifact
         - ~~Schema specification - MLflow~~
-        - Implementation
+        - ~~Implementation~~
             - ~~Scikit-learn & MLflow~~
-            - FLAML & MLflow
-            - Ray & MLflow
+            - ~~FLAML & MLflow~~
+            - ~~Ray & MLflow~~
+        - Artifact
 
 + Documentation
     - [x] ~~Migrate online document into organization repository~~
