@@ -42,6 +42,7 @@
         - ~~Design pattern diagram~~
         - ~~Workflow class diagram~~
         - ~~Storage mechanism diagram~~
+    - [ ] Algorithm & Function Progress From
 
 + Optimization
     - [x] ~~Abstract core functionalities to simplify the pipeline~~
