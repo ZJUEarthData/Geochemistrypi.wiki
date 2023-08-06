@@ -14,13 +14,17 @@
         - ~~SQLite database~~
 
 + ML Task Storage
-    - [ ] Define and implement the schema to store metadata and artifact
+    - [x] ~~Define and implement the schema to store metadata and artifact~~
         - ~~Schema specification - MLflow~~
         - ~~Implementation~~
             - ~~Scikit-learn & MLflow~~
             - ~~FLAML & MLflow~~
             - ~~Ray & MLflow~~
-        - Artifact
+        - ~~Artifact~~
+    - [x] ~~Formalize the local store format~~
+        - ~~Data Store~~
+        - ~~Image Store~~
+        - ~~Model Store~~
 
 + Documentation
     - [x] ~~Migrate online document into organization repository~~
@@ -33,17 +37,36 @@
         - Algorithm functionality addition procedure
     - [ ] Make framework-related design drawing
         - ~~System architecture diagram~~
-        - ~~User activity diagram~~
-        - ~~MLOps pipeline diagram~~
+        - User activity diagram
+        - ~~Customized ML pipeline diagram~~
+        - ~~Design pattern diagram~~
+        - ~~Workflow class diagram~~
+        - ~~Storage mechanism diagram~~
 
 + Optimization
-    - [ ] Abstract core functionalities to simplify the pipeline
+    - [x] ~~Abstract core functionalities to simplify the pipeline~~
+        - ~~Refactor four modes application functions~~
+        - ~~Build up Mixin class~~
     - [x] ~~Regulate CI for Python and Typescript~~
     - [x] ~~Regulate environment variable management~~
+    - [x] ~~Fix statistic analysis bug~~
+    - [x] ~~Improve World Map Projection~~
 
+# v0.3.0 -> v0.4.0 🎯
 + Refactoring
     - [ ] Business logic should match to API
     - [ ] Storage should be divided as SQLAlchemyStore and FilesystemStore
+
++ Model Inference in Customized ML Pipeline
+
++ Algorithm & Function
+    - [ ] Classification
+        - Sample balance
+        - Binary & Multi-class classification
+
++ Web Interface for Customized ML Pipeline
+
+
 
     
  
