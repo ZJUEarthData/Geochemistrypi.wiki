@@ -1,1 +1,1 @@
-Welcome to the geochemistrypi wiki!
+Welcome to the Geochemistry Pi wiki!
