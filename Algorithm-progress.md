@@ -9,6 +9,7 @@
 ### 1.7 Xgboost
 ### 1.8 Multi-layer Perceptron
 ### 1.9 K-Nearest Neighbour 
+### 1.10 Gradient Boosting
 
 
 
