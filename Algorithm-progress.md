@@ -1,6 +1,8 @@
 # 1. Repression
 
 ### 1.1 Linear Regression 
+ * 1.1.1 Lasso regression
+
 ### 1.2 Polynomial Regression
 ### 1.3 Support Vector Machine
 ### 1.4 Decision Tree
@@ -10,8 +12,6 @@
 ### 1.8 Multi-layer Perceptron
 ### 1.9 K-Nearest Neighbour 
 ### 1.10 Gradient Boosting
-
-
 
 
 # 2.Classification
@@ -36,4 +36,7 @@
 
 ### 4.1 PCA
 ### 4.2 T-SNE
+### 4.3 MDS
+
+
 
