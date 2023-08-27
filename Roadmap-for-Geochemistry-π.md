@@ -1,3 +1,35 @@
+# v0.3.0 -> v0.4.0 🎯
++ Access Layer
+    - [ ] Encapsulate a `.exe` software version
+
++ Core Components
+    - [x] ~~Model inference in customized ML pipeline (CLI version) by transform pipeline~~
+
++ Documentation
+    - [ ] Make developer-related documents
+        - Algorithm functionality addition procedure
+        - Append the corresponding operations on Windows in the developer section
+    - [ ] Make framework-related design drawing
+        - User activity diagram
+
++ Algorithm & Function
+    - [ ] Classification
+        - ~~Sample balance~~
+        - Binary & Multi-class classification
+
++ Web Development 
+    - [ ] Refactoring
+       - Business logic (Customized ML Pipeline) should match to RESTful API
+       - Storage should be divided as SQLAlchemyStore and FilesystemStore
+           - SQLite
+           - PostgreSQL
+           - S3
+       - Rate limiting
+       - Change synchronization into asynchronization 
+           - Threading pool
+           - Message queue
+       
+
 # v0.2.1 -> v0.3.0 🎯
 + Functionality Building
     - [x] ~~Build T-SNE algorithm for decomposition section~~
@@ -5,7 +37,6 @@
     - [x] ~~Build CLI command to activate offline server~~
 
 + Access Layer
-    - [ ] Encapsulate a `.exe` software version
     - [x] ~~Build up web portal template~~
         - ~~Login page~~
         - ~~Home page~~
@@ -28,21 +59,19 @@
 
 + Documentation
     - [x] ~~Migrate online document into organization repository~~
-    - [ ] Optimize and integrate online documents
-    - [ ] Optimize and resolve sphinx related problem
-    - [ ] Make developer-related documents
+    - [x] ~~Optimize and integrate online documents~~
+    - [x] ~~Optimize and resolve sphinx related problem~~
+    - [x] ~~Make developer-related documents~~
         - ~~Git operation~~
         - ~~Local deployment~~
         - ~~Docker deployment~~
-        - Algorithm functionality addition procedure
-    - [ ] Make framework-related design drawing
+    - [x] ~~Make framework-related design drawing~~
         - ~~System architecture diagram~~
-        - User activity diagram
         - ~~Customized ML pipeline diagram~~
         - ~~Design pattern diagram~~
         - ~~Workflow class diagram~~
         - ~~Storage mechanism diagram~~
-    - [ ] Algorithm & Function Progress From
+    - [x] ~~Algorithm & Function Progress Form~~
 
 + Optimization
     - [x] ~~Abstract core functionalities to simplify the pipeline~~
@@ -51,21 +80,8 @@
     - [x] ~~Regulate CI for Python and Typescript~~
     - [x] ~~Regulate environment variable management~~
     - [x] ~~Fix statistic analysis bug~~
-    - [x] ~~Improve World Map Projection~~
+    - [x] ~~Improve World Map Projection by using dynamical importing~~
 
-# v0.3.0 -> v0.4.0 🎯
-+ Refactoring
-    - [ ] Business logic should match to API
-    - [ ] Storage should be divided as SQLAlchemyStore and FilesystemStore
-
-+ Model Inference in Customized ML Pipeline
-
-+ Algorithm & Function
-    - [ ] Classification
-        - Sample balance
-        - Binary & Multi-class classification
-
-+ Web Interface for Customized ML Pipeline
 
 
 
