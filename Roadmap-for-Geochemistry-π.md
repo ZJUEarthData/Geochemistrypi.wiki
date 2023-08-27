@@ -17,6 +17,10 @@
         - ~~Sample balance~~
         - Binary & Multi-class classification
 
++ Video
+    - [ ] Continuous training
+    - [ ] Machine Learning Lifecycle management
+
 + Web Development 
     - [ ] Refactoring
        - Business logic (Customized ML Pipeline) should match to RESTful API
