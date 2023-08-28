@@ -24,6 +24,7 @@
 + Web Development 
     - [ ] Refactoring
        - Business logic (Customized ML Pipeline) should match to RESTful API
+       - Unit testing frameworks
        - Storage should be divided as SQLAlchemyStore and FilesystemStore
            - SQLite
            - PostgreSQL
