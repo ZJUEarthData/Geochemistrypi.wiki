@@ -2,6 +2,7 @@
 
 ### 1.1 Linear Regression 
  * 1.1.1 Lasso regression
+ * 1.1.2 Elastic Net
 
 ### 1.2 Polynomial Regression
 ### 1.3 Support Vector Machine
@@ -23,6 +24,7 @@
 ### 2.5 Extra-Trees
 ### 2.6 Xgboost
 ### 2.7 Multi-layer Perceptron
+### 2.8 Gradient Boosting
 
 
 # 3.Clustering
