@@ -1,4 +1,4 @@
-# 1. Repression
+# 1. Repression🤖
 
 ### 1.1 Linear Regression 
  * 1.1.1 Lasso regression
@@ -15,7 +15,7 @@
 ### 1.10 Gradient Boosting
 
 
-# 2.Classification
+# 2.Classification 🤖
 
 ### 2.1 Logistic Regression
 ### 2.2 Support Vector Machine  
@@ -27,14 +27,14 @@
 ### 2.8 Gradient Boosting
 
 
-# 3.Clustering
+# 3.Clustering 🤖
 
 ### 3.1 KMeans
 ### 3.2 DBSCAN
 
 
 
-# 4.Dimensionality reduction
+# 4.Dimensionality reduction 🤖
 
 ### 4.1 PCA
 ### 4.2 T-SNE
