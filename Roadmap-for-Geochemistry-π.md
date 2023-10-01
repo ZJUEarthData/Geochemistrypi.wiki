@@ -10,11 +10,18 @@
         - Algorithm functionality addition procedure
         - Append the corresponding operations on Windows in the developer section
     - [ ] Make framework-related design drawing
-        - User activity diagram
+        - ~~User activity diagram~~
+
++ Pipeline
+    - [x] ~~Feature selection~~
 
 + Algorithm & Function
+    - [ ] New algorithm
+        - ~~KNN classification~~
+        - SGD regression
     - [ ] Classification
         - ~~Sample balance~~
+        - ~~Labels customization~~
         - Binary & Multi-class classification
 
 + Video
@@ -23,15 +30,15 @@
 
 + Web Development 
     - [ ] Refactoring
+       - Allow users to submit batch processing file
        - Business logic (Customized ML Pipeline) should match to RESTful API
        - Unit testing frameworks
        - Storage should be divided as SQLAlchemyStore and FilesystemStore
            - SQLite
-           - PostgreSQL
            - S3
        - Rate limiting
        - Change synchronization into asynchronization 
-           - Threading pool
+           - Process pool
            - Message queue
        
 
