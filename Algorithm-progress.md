@@ -13,6 +13,7 @@
 ### 1.8 Multi-layer Perceptron
 ### 1.9 K-Nearest Neighbour 
 ### 1.10 Gradient Boosting
+### 1.11 SGD regression
 
 
 # 2.Classification 🤖
@@ -25,6 +26,7 @@
 ### 2.6 Xgboost
 ### 2.7 Multi-layer Perceptron
 ### 2.8 Gradient Boosting
+### 2.9 K-Nearest Neighbors
 
 
 # 3.Clustering 🤖
