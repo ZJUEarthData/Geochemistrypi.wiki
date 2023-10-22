@@ -9,7 +9,7 @@
     - [ ] Make developer-related documents
         - Algorithm functionality addition procedure
         - Append the corresponding operations on Windows in the developer section
-    - [ ] Make framework-related design drawing
+    - [x] Make framework-related design drawing
         - ~~User activity diagram~~
 
 + Pipeline
