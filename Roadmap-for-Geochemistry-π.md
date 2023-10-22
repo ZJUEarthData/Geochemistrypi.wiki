@@ -18,11 +18,13 @@
 + Algorithm & Function
     - [ ] New algorithm
         - ~~KNN classification~~
-        - SGD regression
+        - ~~SGD regression~~
     - [ ] Classification
         - ~~Sample balance~~
         - ~~Labels customization~~
-        - Binary & Multi-class classification
+        - Binary & multi-class classification differentiation
+    - [ ] Clustering & Decomposition
+        - more common application functions
 
 + Video
     - [ ] Continuous training
