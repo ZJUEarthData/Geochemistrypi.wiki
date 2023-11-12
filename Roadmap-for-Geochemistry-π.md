@@ -1,6 +1,6 @@
 # v0.3.0 -> v0.4.0 🎯
 + Access Layer
-    - [ ] Encapsulate a `.exe` software version
+    - [x] Encapsulate a `.exe` software version
 
 + Core Components
     - [x] ~~Model inference in customized ML pipeline (CLI version) by transform pipeline~~
@@ -27,7 +27,7 @@
         - more common application functions
 
 + Video
-    - [ ] Continuous training
+    - [ ] Continuous training & Model Inference
     - [ ] Machine Learning Lifecycle management
 
 + Web Development 
