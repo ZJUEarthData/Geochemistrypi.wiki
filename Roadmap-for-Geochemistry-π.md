@@ -1,35 +1,4 @@
-# v0.3.0 -> v0.4.0 🎯
-+ Access Layer
-    - [x] Encapsulate a `.exe` software version
-
-+ Core Components
-    - [x] ~~Model inference in customized ML pipeline (CLI version) by transform pipeline~~
-
-+ Documentation
-    - [ ] Make developer-related documents
-        - Algorithm functionality addition procedure
-        - Append the corresponding operations on Windows in the developer section
-    - [x] Make framework-related design drawing
-        - ~~User activity diagram~~
-
-+ Pipeline
-    - [x] ~~Feature selection~~
-
-+ Algorithm & Function
-    - [ ] New algorithm
-        - ~~KNN classification~~
-        - ~~SGD regression~~
-    - [ ] Classification
-        - ~~Sample balance~~
-        - ~~Labels customization~~
-        - Binary & multi-class classification differentiation
-    - [ ] Clustering & Decomposition
-        - more common application functions
-
-+ Video
-    - [ ] Continuous training & Model Inference
-    - [ ] Machine Learning Lifecycle management
-
+# v0.4.0 -> v0.5.0 🎯
 + Web Development 
     - [ ] Refactoring
        - Allow users to submit batch processing file
@@ -42,7 +11,58 @@
        - Change synchronization into asynchronization 
            - Process pool
            - Message queue
+
++ Algorithm & Function
+    - [ ] Clustering & Decomposition
+        - more common application functions
+
++ Documentation
+    - [ ] Make developer-related documents
+        - Algorithm functionality addition procedure
+        - Append the corresponding operations on Windows in the developer section
+
++ Video
+    - [ ] Continuous training & Model Inference
+    - [ ] Machine Learning Lifecycle management
+
+
+# v0.3.0 -> v0.4.0 🎯
++ Access Layer
+    - [x] Encapsulate a `.exe` software version
+
++ Core Components
+    - [x] ~~Model inference in customized ML pipeline (CLI version) by transform pipeline~~
+
++ Documentation
+    - [x] ~~Make design diagrams of the whole project~~
        
++ Pipeline
+    - [x] ~~Feature selection~~
+    - [x] ~~CSV data file import~~
+    - [x] ~~Data selection function with null, space and Chinese parentheses dection functionality~~
+    - [x] ~~Feature scaling for unsupervised learning~~
+    - [x] ~~Built-in inference dataset loading~~
+
++ Algorithm 
+    - [x] ~~New algorithm~~
+        - ~~KNN classification~~
+        - ~~SGD classification~~
+        - ~~Gradient Boosting classification~~
+        - ~~SGD regression~~
+        - ~~Elastic Net Regression~~
+    - [x] ~~Classification~~
+        - ~~Sample balance~~
+        - ~~Labels customization~~
+        - ~~Multi-class label and binary label training for all classification models~~
+    - [x] ~~Decomposition~~
+        - ~~Reduced data storage for all decomposition model~~
+    - [x] ~~Clustering~~
+        - ~~Silhouette score frequency diagram for all clustering model~~
+        - ~~Two clustering model score for all clustering model~~
+
++ Enhancement
+    - [x] ~~Lasso regression model with automatic parameter tuning functionality~~
+
 
 # v0.2.1 -> v0.3.0 🎯
 + Functionality Building
