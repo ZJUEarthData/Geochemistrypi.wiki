@@ -1,16 +1,25 @@
 # v0.4.0 -> v0.5.0 🎯
 + Web Development 
-    - [ ] Refactoring
-       - Allow users to submit batch processing file
-       - Business logic (Customized ML Pipeline) should match to RESTful API
-       - Unit testing frameworks
-       - Storage should be divided as SQLAlchemyStore and FilesystemStore
-           - SQLite
-           - S3
-       - Rate limiting
-       - Change synchronization into asynchronization 
+    - [ ] Allow users to submit batch processing file
+    - [ ] Business logic (Customized ML Pipeline) should match to RESTful API
+    - [ ] Unit testing
+    - [ ] Storage should be divided as SQLAlchemyStore and FilesystemStore
+        - Object Storage Service
+        - SQLite
+    - [ ] Rate limiting
+        - Change synchronization into asynchronization 
            - Process pool
            - Message queue
+
++ Pipeline
+    - [x] ~~Missing value process section~~
+        - ~~provide three ways to deal with missing values~~
+           - ~~Keep the missing values. Subsequently, only the models that support missing values are available.~~
+           - ~~Drop the rows with missing values~~
+           - ~~Impute the missing values with one of the imputation techniques.~~
+
++ Testing
+    - [ ] Exhaust all options automatically
 
 + Algorithm & Function
     - [ ] Clustering & Decomposition
@@ -28,7 +37,7 @@
 
 # v0.3.0 -> v0.4.0 🎯
 + Access Layer
-    - [x] Encapsulate a `.exe` software version
+    - [x] ~~Encapsulate a `.exe` software version~~
 
 + Core Components
     - [x] ~~Model inference in customized ML pipeline (CLI version) by transform pipeline~~
