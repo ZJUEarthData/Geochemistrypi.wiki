@@ -27,6 +27,7 @@
 ### 2.7 Multi-layer Perceptron
 ### 2.8 Gradient Boosting
 ### 2.9 K-Nearest Neighbors
+### 2.10 SGD 
 
 
 # 3.Clustering 
