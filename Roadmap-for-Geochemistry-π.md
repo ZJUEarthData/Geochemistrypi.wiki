@@ -17,6 +17,7 @@
            - ~~Keep the missing values. Subsequently, only the models that support missing values are available.~~
            - ~~Drop the rows with missing values~~
            - ~~Impute the missing values with one of the imputation techniques.~~
+    - [x] Fixed random state for all models
 
 + Testing
     - [ ] Exhaust all options automatically
@@ -24,10 +25,14 @@
 + Algorithm & Function
     - [ ] Clustering & Decomposition
         - more common application functions
+    - [ ] New algorithm
+        - ~~Bayesian ridge regression~~
+        - ~~Agglomerative clustering~~
 
 + Documentation
     - [ ] Make developer-related documents
-        - Algorithm functionality addition procedure
+        - ~~Algorithm addition procedure~~
+        - functionality addition procedure
         - Append the corresponding operations on Windows in the developer section
 
 + Video
