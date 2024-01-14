@@ -34,6 +34,7 @@
 
 ### 3.1 KMeans
 ### 3.2 DBSCAN
+### 3.3 Agglomerative
 
 
 
