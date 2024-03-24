@@ -2,7 +2,9 @@
 + Web Development 
     - [ ] Allow users to submit batch processing file
     - [ ] Single sign-on via DDE
-    - [ ] Business logic (Customized ML Pipeline) should match to RESTful API
+    - [ ] UI design
+        - ~~Draft of training pipeline~~
+        - Figma version
     - [ ] Unit testing
     - [ ] Storage should be divided as SQLAlchemyStore and FilesystemStore
         - Object Storage Service via Alibaba Cloud
@@ -13,10 +15,11 @@
            - Message queue
     - [ ] MLflow Integration
         - ~~MLflow YML file error~~
+    - [ ] Business logic (Customized ML Pipeline) should match to RESTful API
 
 + Pipeline
-    - [x] The storage of the predicted value of the training data
-    - [x] Optimization of the loading of built-in application data
+    - [x] ~~The storage of the predicted value of the training data~~
+    - [x] ~~Optimization of the loading of built-in application data~~
     - [ ] Dropping rows with missing values in selected column
     - [ ] Allow users to select empty columns
     - [ ] Summary directory for all result
@@ -36,8 +39,8 @@
 + Documentation
     - [ ] Make developer-related documents
         - Append the corresponding operations on Windows in the developer section
-    - [x] Mind map of all options 
-    - [x] Online docs layout mismatch
+    - [x] ~~Mind map of all options~~
+    - [x] ~~Online docs layout mismatch~~
 
 + Testing
     - [ ] Exhaust all options automatically
