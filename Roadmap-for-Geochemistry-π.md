@@ -1,4 +1,4 @@
-# v0.4.0 -> v0.5.0 🎯
+# v0.5.0 -> v0.6.0 🎯
 + Web Development 
     - [ ] Allow users to submit batch processing file
     - [ ] Business logic (Customized ML Pipeline) should match to RESTful API
@@ -10,7 +10,36 @@
         - Change synchronization into asynchronization 
            - Process pool
            - Message queue
+    - [ ] MLflow Integration
+        - ~~MLflow YML file error~~
 
++ Pipeline
+    - [x] the storage of the predicted value of the training data
+    - [x] optimization of the loading of built-in application data
+    - [ ] Algorithm
+        - Abnormal detection
+            - ~~Isolation forest algorithm addition~~
+        - Decomposition
+            - ~~2d scatter_diagram~~
+            - ~~Heatmap diagram~~
+            - ~~Contour diagram~~
+        - Regression
+            - ~~Formula showing error fix in linear regression~~
+            - ~~Ridge regression addition~~
+        - Clustering
+            - ~~Affinity propagation addition~~
+
++ Documentation
+    - [ ] Make developer-related documents
+        - Append the corresponding operations on Windows in the developer section
+    - [x] Mind map of all options 
+    - [x] Online docs layout mismatch
+
++ Testing
+    - [ ] Exhaust all options automatically
+
+
+# v0.4.0 -> v0.5.0 🎯
 + Pipeline
     - [x] ~~Missing value process section~~
         - ~~provide three ways to deal with missing values~~
@@ -19,25 +48,20 @@
            - ~~Impute the missing values with one of the imputation techniques.~~
     - [x] Fixed random state for all models
 
-+ Testing
-    - [ ] Exhaust all options automatically
-
 + Algorithm & Function
-    - [ ] Clustering & Decomposition
+    - [x] Clustering & Decomposition
         - more common application functions
-    - [ ] New algorithm
+    - [x] New algorithm
         - ~~Bayesian ridge regression~~
         - ~~Agglomerative clustering~~
 
 + Documentation
-    - [ ] Make developer-related documents
+    - [x] Make developer-related documents
         - ~~Algorithm addition procedure~~
-        - functionality addition procedure
-        - Append the corresponding operations on Windows in the developer section
+        - ~~functionality addition procedure~~
 
 + Video
-    - [ ] Continuous training & Model Inference
-    - [ ] Machine Learning Lifecycle management
+    - [x] Machine Learning Lifecycle management
 
 
 # v0.3.0 -> v0.4.0 🎯
