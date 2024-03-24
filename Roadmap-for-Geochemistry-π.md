@@ -50,22 +50,22 @@
            - ~~Keep the missing values. Subsequently, only the models that support missing values are available.~~
            - ~~Drop the rows with missing values~~
            - ~~Impute the missing values with one of the imputation techniques.~~
-    - [x] Fixed random state for all models
+    - [x] ~~Fixed random state for all models~~
 
 + Algorithm & Function
-    - [x] Clustering & Decomposition
+    - [x] ~~Clustering & Decomposition~~
         - more common application functions
-    - [x] New algorithm
+    - [x] ~~New algorithm~~
         - ~~Bayesian ridge regression~~
         - ~~Agglomerative clustering~~
 
 + Documentation
-    - [x] Make developer-related documents
+    - [x] ~~Make developer-related documents~~
         - ~~Algorithm addition procedure~~
         - ~~functionality addition procedure~~
 
 + Video
-    - [x] Machine Learning Lifecycle management
+    - [x] ~~Machine Learning Lifecycle management~~
 
 
 # v0.3.0 -> v0.4.0 🎯
