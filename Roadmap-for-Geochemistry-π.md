@@ -1,11 +1,12 @@
 # v0.5.0 -> v0.6.0 🎯
 + Web Development 
     - [ ] Allow users to submit batch processing file
+    - [ ] Single sign-on via DDE
     - [ ] Business logic (Customized ML Pipeline) should match to RESTful API
     - [ ] Unit testing
     - [ ] Storage should be divided as SQLAlchemyStore and FilesystemStore
-        - Object Storage Service
-        - SQLite
+        - Object Storage Service via Alibaba Cloud
+        - SQLite via Alibaba Cloud
     - [ ] Rate limiting
         - Change synchronization into asynchronization 
            - Process pool
@@ -14,8 +15,11 @@
         - ~~MLflow YML file error~~
 
 + Pipeline
-    - [x] the storage of the predicted value of the training data
-    - [x] optimization of the loading of built-in application data
+    - [x] The storage of the predicted value of the training data
+    - [x] Optimization of the loading of built-in application data
+    - [ ] Dropping rows with missing values in selected column
+    - [ ] Allow users to select empty columns
+    - [ ] Summary directory for all result
     - [ ] Algorithm
         - Abnormal detection
             - ~~Isolation forest algorithm addition~~
