@@ -1,46 +1,58 @@
 # v0.5.0 -> v0.6.0 🎯
 + Web Development 
     - [ ] Allow users to submit batch processing file
-    - [ ] Single sign-on via DDE
-    - [ ] UI design
+    - [x] ~~Single sign-on via DDE~~
+    - [x] ~~UI design~~
         - ~~Draft of training pipeline~~
-        - Figma version
+        - ~~Figma version~~
+    - [x] ~~Web Page~~
+        - ~~Main Page~~
+        - ~~Introduction Page~~
+        - Product Page
     - [ ] Unit testing
-    - [ ] Storage should be divided as SQLAlchemyStore and FilesystemStore
-        - Object Storage Service via Alibaba Cloud
-        - SQLite via Alibaba Cloud
+    - [x] ~~Storage Research - SQLAlchemyStore and FilesystemStore~~
+        - ~~Object Storage Service via Alibaba Cloud~~
+        - ~~MySQL via Alibaba Cloud~~
     - [ ] Rate limiting
         - Change synchronization into asynchronization 
            - Process pool
            - Message queue
-    - [ ] MLflow Integration
+    - [x] ~~MLflow Integration~~
         - ~~MLflow YML file error~~
-    - [ ] Business logic (Customized ML Pipeline) should match to RESTful API
+    - [ ] Business logic (Customized ML Pipeline)
+        - Restful API
+        - Command Line Interface
+    - [x] ~~CI/CD~~
+        - ~~Code formatting of js code is controlled by frontend~~
 
 + Pipeline
     - [x] ~~The storage of the predicted value of the training data~~
     - [x] ~~Optimization of the loading of built-in application data~~
-    - [ ] Dropping rows with missing values in selected column
-    - [ ] Allow users to select empty columns
-    - [ ] Summary directory for all result
-    - [ ] Algorithm
-        - Abnormal detection
+    - [x] ~~Dropping rows with missing values in selected column~~
+    - [x] ~~Summary directory for all result~~
+    - [x] ~~Prediction for the training set~~
+    - [x] Algorithm
+        - ~~Abnormal detection~~
             - ~~Isolation forest algorithm addition~~
-        - Decomposition
+        - ~~Decomposition~~
             - ~~2d scatter_diagram~~
             - ~~Heatmap diagram~~
             - ~~Contour diagram~~
-        - Regression
+        - ~~Regression~~
             - ~~Formula showing error fix in linear regression~~
             - ~~Ridge regression addition~~
-        - Clustering
+        - ~~Clustering~~
             - ~~Affinity propagation addition~~
 
 + Documentation
-    - [ ] Make developer-related documents
-        - Append the corresponding operations on Windows in the developer section
+    - [x] ~~Make developer-related documents~~
+        - ~~Append the corresponding operations on Windows in the developer section~~
     - [x] ~~Mind map of all options~~
     - [x] ~~Online docs layout mismatch~~
+    - [x] ~~add citation info~~
+    - [x] ~~update installation manual~~
+    - [x] ~~update clustering algorithm example~~
+    - [x] ~~add abnormal detection example~~
 
 + Testing
     - [ ] Exhaust all options automatically
@@ -57,7 +69,7 @@
 
 + Algorithm & Function
     - [x] ~~Clustering & Decomposition~~
-        - more common application functions
+        - ~~more common application functions~~
     - [x] ~~New algorithm~~
         - ~~Bayesian ridge regression~~
         - ~~Agglomerative clustering~~
