@@ -1,6 +1,37 @@
-# v0.5.0 -> v0.6.0 🎯
+# v0.6.0 -> v0.7.0 🎯
+
++ CLI Pipeline
+    - [ ] New Mode
+        - Network analysis🌟
+        - Statistical weight bootstrap resampling🌟
+    - [ ] New algorithms
+        - ~~Local outlier factor algorithm in anomaly detection mode~~🌟
+    - [ ] New application functions
+        - ~~Precision-recall vs. threshold diagram in classification mode~~🌟
+    - [ ] Others
+        - ~~Silence of dependency downloading when first launching~~
+        - Run No. in the output data🌟
+
 + Web Development 
     - [ ] Allow users to submit batch processing file
+    - [ ] Rate limiting
+        - Change synchronization into asynchronization 
+           - Process pool
+           - Message queue
+    - [ ] Business logic (Customized ML Pipeline)
+        - Restful API
+        - Command Line Interface
+
++ Testing
+    - [ ] Exhaust all options automatically
+    - [ ] Unit testing
+
++ Documentation
+    - [ ] ~~Rewrite *Add New Model to Framework*~~
+  
+
+# v0.5.0 -> v0.6.0 🏆
++ Web Development 
     - [x] ~~Single sign-on via DDE~~
     - [x] ~~UI design~~
         - ~~Draft of training pipeline~~
@@ -9,19 +40,12 @@
         - ~~Main Page~~
         - ~~Introduction Page~~
         - Product Page
-    - [ ] Unit testing
     - [x] ~~Storage Research - SQLAlchemyStore and FilesystemStore~~
         - ~~Object Storage Service via Alibaba Cloud~~
         - ~~MySQL via Alibaba Cloud~~
-    - [ ] Rate limiting
-        - Change synchronization into asynchronization 
-           - Process pool
-           - Message queue
     - [x] ~~MLflow Integration~~
         - ~~MLflow YML file error~~
-    - [ ] Business logic (Customized ML Pipeline)
-        - Restful API
-        - Command Line Interface
+        - ~~Management of multiple users' resource using OSS and MySQL~~
     - [x] ~~CI/CD~~
         - ~~Code formatting of js code is controlled by frontend~~
 
@@ -54,11 +78,8 @@
     - [x] ~~update clustering algorithm example~~
     - [x] ~~add abnormal detection example~~
 
-+ Testing
-    - [ ] Exhaust all options automatically
 
-
-# v0.4.0 -> v0.5.0 🎯
+# v0.4.0 -> v0.5.0 🏆
 + Pipeline
     - [x] ~~Missing value process section~~
         - ~~provide three ways to deal with missing values~~
@@ -83,7 +104,7 @@
     - [x] ~~Machine Learning Lifecycle management~~
 
 
-# v0.3.0 -> v0.4.0 🎯
+# v0.3.0 -> v0.4.0 🏆
 + Access Layer
     - [x] ~~Encapsulate a `.exe` software version~~
 
@@ -121,7 +142,7 @@
     - [x] ~~Lasso regression model with automatic parameter tuning functionality~~
 
 
-# v0.2.1 -> v0.3.0 🎯
+# v0.2.1 -> v0.3.0 🏆
 + Functionality Building
     - [x] ~~Build T-SNE algorithm for decomposition section~~
     - [x] ~~Build advanced operation for feature engineering section~~
