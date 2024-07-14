@@ -13,6 +13,15 @@
         - Run No. in the output data🌟
 
 + Web Development 
+    - [ ] UI
+        - Login/Register page
+        - Product page
+    - [ ] Frontend
+        - Setup frontend code in Zhejiang University cloud
+        - Login/Register page
+    - [ ] Backend
+        - Research and demo the CLI product in web portal
+        - Improve login and register
     - [ ] Allow users to submit batch processing file
     - [ ] Rate limiting
         - Change synchronization into asynchronization 
