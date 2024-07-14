@@ -8,6 +8,9 @@
         - ~~Local outlier factor algorithm in anomaly detection mode~~🌟
     - [ ] New application functions
         - ~~Precision-recall vs. threshold diagram in classification mode~~🌟
+    - [ ] Refactoring
+        - Allow users to submit batch processing file
+        - Use enum class to replace the comparability of string value
     - [ ] Others
         - ~~Silence of dependency downloading when first launching~~
         - Run No. in the output data🌟
@@ -22,14 +25,10 @@
     - [ ] Backend
         - Research and demo the CLI product in web portal
         - Improve login and register
-    - [ ] Allow users to submit batch processing file
     - [ ] Rate limiting
         - Change synchronization into asynchronization 
            - Process pool
            - Message queue
-    - [ ] Business logic (Customized ML Pipeline)
-        - Restful API
-        - Command Line Interface
 
 + Testing
     - [ ] Exhaust all options automatically
