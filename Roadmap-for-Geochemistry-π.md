@@ -1,5 +1,6 @@
 # v0.6.0 -> v0.7.0 🎯
 
++ Data Modeling
 + CLI Pipeline
     - [ ] New Mode
         - Network analysis🌟
@@ -14,6 +15,7 @@
     - [ ] Others
         - ~~Silence of dependency downloading when first launching~~
         - Run No. in the output data🌟
+        - Download by one-click with input data in the desktop🌟
 
 + Web Development 
     - [ ] UI
