@@ -1,6 +1,7 @@
 # v0.6.0 -> v0.7.0 🎯
 
 + Data Modeling
+
 + CLI Pipeline
     - [ ] New Mode
         - Network analysis🌟
@@ -12,10 +13,12 @@
     - [ ] Refactoring
         - Allow users to submit batch processing file
         - Use enum class to replace the comparability of string value
+        - Use @property to access and set instance's data
     - [ ] Others
         - ~~Silence of dependency downloading when first launching~~
         - Run No. in the output data🌟
         - Download by one-click with input data in the desktop🌟
+ 
 
 + Web Development 
     - [ ] UI
