@@ -2,49 +2,44 @@
 
 + CLI Pipeline
     - [ ] New Mode
-        - Network analysis🌟
+        - Network analysis
         - Time Series Analysis with statistical resampling🌟
     - [ ] New algorithms
         - ~~Local outlier factor algorithm in anomaly detection mode~~🌟
-        - Mean shift algorithm in clustering mode
+        - ~~Mean shift algorithm in clustering mode~~
     - [ ] New application functions
         - ~~Precision-recall vs. threshold diagram in classification mode~~🌟
     - [ ] New features
-        - ~~Customized mean normalization~~
-        - Statistical weight bootstrap resampling🌟
+        - ~~Customized mean normalization~~🌟
     - [ ] Refactoring
         - Allow users to submit batch processing file
         - Use enum class to replace the comparability of string value
         - Use @property to access and set instance's data
-        - Run No. in the output data🌟
+        - ~~Unique identifier in the output data~~🌟
     - [ ] Other 
         - ~~Silence of dependency downloading when first launching~~
-        - Download by one-click with input data in the desktop🌟
+        - ~~Download by one-click with input data in the desktop~~🌟
 
 + Documentation
     - [x] ~~Rewrite *Add New Model to Framework*~~
     - [x] ~~Rewrite *Regression Model example*~~
-    - [ ] Fix the warnings and errors when compiling docs using sphinx 
+    - [x] ~~Fix the warnings and errors when compiling docs using sphinx~~ 
+    - [x] ~~Launch chatbot in online docs~~🌟
+    - [x] ~~Add testing procedure~~
 
 + Web Development 
     - [ ] UI
         - Product page
-    - [ ] Frontend
-        - Setup frontend code in Zhejiang University cloud
-        - Login/Register page
+        - ~~Introduction page~~
+    - [x] Frontend
+        - ~~Setup frontend code in Zhejiang University cloud~~
     - [ ] Backend
         - Research and demo the CLI product in web portal
-        - Improve login and register
-    - [ ] Rate limiting
-        - Change synchronization into asynchronization 
-           - Process pool
-           - Message queue
 
 + Thermodynamic Modeling
 
 + Testing
     - [ ] Exhaust all options automatically
-    - [ ] Unit testing
  
 
 # v0.5.0 -> v0.6.0 🏆
