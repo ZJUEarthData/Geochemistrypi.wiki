@@ -25,6 +25,8 @@
     - [x] ~~Rewrite *Regression Model example*~~
     - [x] ~~Fix the warnings and errors when compiling docs using sphinx~~ 
     - [x] ~~Add testing procedure~~
+    - [] Add the details of the hyperparameters in automl
+    - [] Add the basic use of sphinx framework
 
 + Web Development 
     - [x] ~~Launch chatbot for online docs~~🌟
