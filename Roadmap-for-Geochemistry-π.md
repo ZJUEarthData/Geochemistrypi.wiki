@@ -24,10 +24,10 @@
     - [x] ~~Rewrite *Add New Model to Framework*~~
     - [x] ~~Rewrite *Regression Model example*~~
     - [x] ~~Fix the warnings and errors when compiling docs using sphinx~~ 
-    - [x] ~~Launch chatbot in online docs~~🌟
     - [x] ~~Add testing procedure~~
 
 + Web Development 
+    - [x] ~~Launch chatbot for online docs~~🌟
     - [ ] UI
         - Product page
         - ~~Introduction page~~
