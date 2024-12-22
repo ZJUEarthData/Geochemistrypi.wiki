@@ -2,41 +2,44 @@
 
 + CLI Pipeline
     - [ ] New Mode
-        - Network analysis
         - Time Series Analysis with statistical resampling🌟
     - [ ] New algorithms
         - ~~Local outlier factor algorithm in anomaly detection mode~~🌟
         - ~~Mean shift algorithm in clustering mode~~
-    - [ ] New application functions
+        - AdaBoost algorithm in classification and regression mode
+    - [x] New application functions
         - ~~Precision-recall vs. threshold diagram in classification mode~~🌟
-    - [ ] New features
+    - [x] New features
         - ~~Customized mean normalization~~🌟
+        - ~~Reading data file from desktop~~🌟
+        - ~~Unique identifier in the output data~~🌟
     - [ ] Refactoring
         - Allow users to submit batch processing file
         - Use enum class to replace the comparability of string value
         - Use @property to access and set instance's data
-        - ~~Unique identifier in the output data~~🌟
-    - [ ] Other 
+    - [x] Installation 
         - ~~Silence of dependency downloading when first launching~~
-        - ~~Download by one-click with input data in the desktop~~🌟
+        - ~~Download geopi by one-click via .exe~~🌟
 
 + Documentation
     - [x] ~~Rewrite *Add New Model to Framework*~~
     - [x] ~~Rewrite *Regression Model example*~~
     - [x] ~~Fix the warnings and errors when compiling docs using sphinx~~ 
     - [x] ~~Add testing procedure~~
-    - [] Add the details of the hyperparameters in automl
-    - [] Add the basic use of sphinx framework
+    - [x] ~~Add the encapsulation and download of .exe~~
+    - [ ] Add the details of the hyperparameters in automl
+    - [ ] Add the basic use of sphinx framework
 
 + Web Development 
     - [x] ~~Launch chatbot for online docs~~🌟
-    - [ ] UI
-        - Product page
+    - [x] UI
+        - ~~Product page~~
         - ~~Introduction page~~
     - [x] Frontend
         - ~~Setup frontend code in Zhejiang University cloud~~
-    - [ ] Backend
-        - Research and demo the CLI product in web portal
+        - ~~Introduction page~~
+    - [x] Backend
+        - ~~Research and demo the CLI product in web portal~~
 
 + Thermodynamic Modeling
 
