@@ -1,22 +1,52 @@
-# v0.6.0 -> v0.7.0 🎯
-
+# v0.7.0 -> v0.8.0 🎯
 + CLI Pipeline
     - [ ] New Mode
         - Time Series Analysis with statistical resampling🌟
     - [ ] New algorithms
+        - ~~AdaBoost algorithm in classification mode~~
+        - AdaBoost algorithm in regression mode
+        - Spectral Cluster in clustering mode
+        - OPTICS in clustering mode
+    - [ ] New application functions
+        - Clustering from K=2 to K=10 automatically for the clustering algorithm
+    - [ ] Refactoring
+        - Allow users to submit batch processing file
+        - ~~Use enum class to replace the comparability of string value~~
+        - Use @property to access and set instance's data
+    - [ ] Bugs
+        - Exception of GenericUnivariate Selection in feature selection section
+        - Issues of the new constructed features from the second one onwards
+        - Issue of running SVR with automl 
+        - Issue of running Decision Tree with automl 
+
++ Documentation
+    - [ ] Add the details of the hyperparameters in automl
+    - [ ] Add the basic use of sphinx framework
+    - [ ] Videos
+
++ Web Development
+    - [ ] Terminal simulation demo in online documentation website
+
++ Thermodynamic Modeling
+    - [ ] Sulfur solubility
+    - [ ] Fsolve
+
++ Testing
+    - [ ] Exhaust all options automatically
+
+
+# v0.6.0 -> v0.7.0 🏆
+
++ CLI Pipeline
+    - [x] New algorithms
         - ~~Local outlier factor algorithm in anomaly detection mode~~🌟
         - ~~Mean shift algorithm in clustering mode~~
-        - AdaBoost algorithm in classification and regression mode
     - [x] New application functions
         - ~~Precision-recall vs. threshold diagram in classification mode~~🌟
     - [x] New features
         - ~~Customized mean normalization~~🌟
         - ~~Reading data file from desktop~~🌟
         - ~~Unique identifier in the output data~~🌟
-    - [ ] Refactoring
-        - Allow users to submit batch processing file
-        - Use enum class to replace the comparability of string value
-        - Use @property to access and set instance's data
     - [x] Installation 
         - ~~Silence of dependency downloading when first launching~~
         - ~~Download geopi by one-click via .exe~~🌟
@@ -27,8 +57,6 @@
     - [x] ~~Fix the warnings and errors when compiling docs using sphinx~~ 
     - [x] ~~Add testing procedure~~
     - [x] ~~Add the encapsulation and download of .exe~~
-    - [ ] Add the details of the hyperparameters in automl
-    - [ ] Add the basic use of sphinx framework
 
 + Web Development 
     - [x] ~~Launch chatbot for online docs~~🌟
@@ -40,11 +68,6 @@
         - ~~Introduction page~~
     - [x] Backend
         - ~~Research and demo the CLI product in web portal~~
-
-+ Thermodynamic Modeling
-
-+ Testing
-    - [ ] Exhaust all options automatically
  
 
 # v0.5.0 -> v0.6.0 🏆
