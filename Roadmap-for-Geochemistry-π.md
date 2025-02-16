@@ -22,7 +22,11 @@
 + Documentation
     - [ ] Add the details of the hyperparameters in automl
     - [ ] Add the basic use of sphinx framework
-    - [ ] Videos
+    - [x] Videos
+        - ~~Geochemistry π v0.7.0 Introduction Video~~
+        - ~~Geochemistry π v0.7.0 for Regression Demo~~ 
+        - ~~Geochemistry π v0.7.0 for Classification Demo~~ 
+        - ~~Geochemistry π - Installation Guide via EXE File~~
 
 + Web Development
     - [ ] Terminal simulation demo in online documentation website
